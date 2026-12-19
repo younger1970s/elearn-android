@@ -14,6 +14,10 @@
 
 Nothing else is needed - the script has no server dependency.
 
+## Widget Install
+
+Install the widget, and follow the instructions in the popup.  Ensure Firefox is installed.  Should take you to the violentmonkey extension page to add to Firefox.
+
 ## Getting the script onto the phone
 
 Transfer `elearn_auto_android.user.js` to the phone any way you like (email
